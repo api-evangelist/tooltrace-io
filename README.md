@@ -1,4 +1,4 @@
-# tooltrace-io
+# ToolTrace
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,131 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-tooltrace-io is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tooltrace.io/
+ToolTrace provides a suite of APIs for email verification, URL monitoring, web scraping, content extraction, metadata extraction, link extraction, schema extraction, SEO audit, XML sitemap checking, and tech stack detection. Their platform offers high accuracy (e.g., 97.9% email verification) and a range of free tools for developers to validate and enrich web data. The company focuses on delivering reliable, scalable web intelligence services for developers and businesses seeking to improve data quality and SEO performance.
+
+**Areas:** Email Verification · Web Scraping · SEO · Data Enrichment · API Platform · Company
+
+## ToolTrace on APIs.io
+
+Everything profiled for ToolTrace is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tooltrace-io/](https://apis.io/providers/tooltrace-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [ToolTrace Analysis API](https://apis.io/apis/tooltrace-io/tooltrace-io-analysis-api/) — Analyze webpage quality and SEO.
+- [ToolTrace Extraction API](https://apis.io/apis/tooltrace-io/tooltrace-io-extraction-api/) — Extract content and page intelligence.
+- [ToolTrace Verification API](https://apis.io/apis/tooltrace-io/tooltrace-io-verification-api/) — The Verification API from ToolTrace — 5 operation(s) for verification.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ToolTrace Agentic Access](https://apis.io/agentic-access/tooltrace-io/tooltrace-io-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ExtractRequest](https://apis.io/schemas/tooltrace-io/tooltrace-io-extract-request/)
+- [ExtractResponse](https://apis.io/schemas/tooltrace-io/tooltrace-io-extract-response/)
+- [JobSummary](https://apis.io/schemas/tooltrace-io/tooltrace-io-job-summary/)
+- [NormalizedUrlRequest](https://apis.io/schemas/tooltrace-io/tooltrace-io-normalized-url-request/)
+- [SitemapInspectResponse](https://apis.io/schemas/tooltrace-io/tooltrace-io-sitemap-inspect-response/)
+- [UrlRequest](https://apis.io/schemas/tooltrace-io/tooltrace-io-url-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tooltrace Io Context](https://apis.io/jsonld/tooltrace-io/tooltrace-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ToolTrace API Rules](https://apis.io/rules/tooltrace-io/tooltrace-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ToolTrace Authentication](https://apis.io/security/tooltrace-io/tooltrace-io-authentication/)
+- [ToolTrace Domain Security](https://apis.io/security/tooltrace-io/tooltrace-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ToolTrace Plans Pricing](https://apis.io/plans/tooltrace-io/tooltrace-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tooltrace.io/)
+- [Documentation](https://tooltrace.io/docs)
+- [Getting started](https://tooltrace.io/blog/web-scraping-api-quickstart/)
+- [Pricing](https://tooltrace.io/pricing)
+- [Sign up](https://tooltrace.io/signup)
+- [Blog](https://tooltrace.io/blog)
+- [Terms of service](https://tooltrace.io/terms)
+- [Privacy policy](https://tooltrace.io/privacy)
+
+## API Evangelist rating
+
+**Kin Score 57.7** — strong · rubric 0.27.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 62.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 49.3 |
+| Access clarity | 73.2 |
+
+**Agent readiness 41.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tooltrace-io/](https://apis.io/providers/tooltrace-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ToolTrace: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tooltrace-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
